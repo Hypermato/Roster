@@ -3,7 +3,7 @@ Manager.__index = Manager
 
 export type Object = typeof(setmetatable({}::{Player:Player}, Manager))
 
-function Manager.new(Player:Player, RelicName:string):Object
+function Manager.new(Player:Player):Object
 	local self = setmetatable(Manager.__index, {})
 	
 	self.Player = Player
