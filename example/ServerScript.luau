@@ -14,7 +14,9 @@ Players.PlayerAdded:Connect(function(Player)
 	Controller = Handler:Set(Player, "Manager_01")
 	
 	task.delay(3, function()
-		Controller:DoSomething()
+		if Controller then
+			Controller:DoSomething()
+		end
 	end)
 end)
 
