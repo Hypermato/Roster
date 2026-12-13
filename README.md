@@ -15,7 +15,7 @@ Creates a new Handler.
 **Parameters**
 
 | Name | Type |
-|---|---|---|
+|---|---|
 | `Configs` | `table` |
 
 **Configuration**
