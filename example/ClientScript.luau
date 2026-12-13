@@ -12,7 +12,9 @@ local Handler = Roster.CreateHandler({
 local Controller = Handler:Set(Player, "Manager_01")
 
 task.delay(3, function()
-	Controller:DoSomething()
+	if Controller then
+		Controller:DoSomething()
+	end
 end)
 
 Players.PlayerRemoving:Connect(function(RemovingPlayer)
