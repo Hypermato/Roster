@@ -14,16 +14,16 @@ Creates a new Handler.
 
 **Parameters**
 
-| Name | Type | Description |
+| Name | Type |
 |---|---|---|
-| `Configs` | `table` | Configuration for the Handler |
+| `Configs` | `table` |
 
 **Configuration**
 
 | Name | Type | Description |
 |---|---|---|
-| `Manager` | `Manager` | Manager you want to set up the Handler for |
-| `Name` | `string` | Name of the Manager |
+| `Manager` | `Manager` | Manager with `.new()` and `:Delete()` |
+| `Name` | `string` | Scope for the Manager |
 
 **Example**
 
