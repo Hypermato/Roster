@@ -30,7 +30,6 @@ local Handler = Roster.CreateHandler({
 
 ### `Handler:Set(Player: Player, Name: string) → Controller?`
 
-Basically `:Init()`.
 
 Removes the current Controller and sets up a new Controller using `Manager.new()`.
 
