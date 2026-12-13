@@ -12,13 +12,7 @@ Roster is a shared generic controller handler per player for Roblox (Luau)
 
 Creates a new Handler.
 
-**Parameters**
-
-| Name | Type |
-|---|---|
-| `Configs` | `table` |
-
-**Configuration**
+**Configs**
 
 | Name | Type | Description |
 |---|---|---|
