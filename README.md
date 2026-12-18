@@ -1,7 +1,6 @@
 # Roster
 Roster is a shared generic controller handler per player for Roblox (Luau)
 [@hypermato](https://github.com/Hypermato) on GitHub / @.hypermato on Discord
-
 Useful for Client Classes like Guns, Cars, Movement, Character Selection Systems
 ---
 
